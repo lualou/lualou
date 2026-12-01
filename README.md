@@ -23,8 +23,8 @@ local Table = {
     },
 
     File = {
-        Version = "4fc3241a7fd1a205ab3d2cf4a760ee9e253647a4",
-        LastUpdated = "Mon, 30 Nov 2026 05:25:41 GMT",
+        Version = "be24d70142aaadb39a5072d2e068de82f440ccae",
+        LastUpdated = "Tue, 01 Dec 2026 13:21:24 GMT",
     },
 }
 
